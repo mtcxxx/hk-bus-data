@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "generated": "2026-12-26T10:58:35.892Z",
+  "gtfsDate": "2026-12-21",
+  "hash": "7bc773a4a96d257b",
+  "routes": 2265,
+  "stops": 4330,
+  "withLiveEta": 2241,
+  "mtrStations": 97
+}
